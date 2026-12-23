@@ -33,4 +33,6 @@ I build quant research projects end to end: real data, tested Python, an interac
 
 **Tools:** Python (NumPy, pandas, SciPy, numba), pytest, GitHub Actions, Plotly, JavaScript.
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/daksh-jain-7a3424331) · B.Tech, Thapar Institute of Engineering & Technology (2027)
+
 *All projects are educational research, not investment advice.*
