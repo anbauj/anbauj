@@ -35,4 +35,4 @@ I build quant research projects end to end: real data, tested Python, an interac
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/daksh-jain-7a3424331) · B.Tech, Thapar Institute of Engineering & Technology (2027)
 
-*All projects are educational research, not investment advice.*
+*All projects are independent personal projects, built on my own initiative as a student. None was commissioned by, done for, or affiliated with any company named in them; company data is public or synthetic. Educational research, not investment advice.*
