@@ -27,6 +27,7 @@ I build quant research projects end to end: real data, tested Python, an interac
 
 | Project | What it shows | Live |
 |---|---|---|
+| [Industrial RAG & agents](https://github.com/anbauj/industrial-rag-eval-) | Retrieval-augmented agents with governed SQL tools, guardrails, red-team evals and token-cost tracing, on a fictional steel plant | [site](https://anbauj.github.io/industrial-rag-eval-/) |
 | [Robot arm 3D simulator](https://github.com/anbauj/robot-arm-3d-sim) | 6-DOF kinematics with an interactive WebGL simulator | [site](https://anbauj.github.io/robot-arm-3d-sim/) |
 | [Directional hearing headset](https://github.com/anbauj/smart-directional-hearing-headset) | ESP32 firmware and a browser DSP simulator for direction finding | [site](https://anbauj.github.io/smart-directional-hearing-headset/) |
 
