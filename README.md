@@ -7,6 +7,7 @@ I build quant research projects end to end: real data, tested Python, an interac
 | Project | What it shows | Live |
 |---|---|---|
 | [RSPS trend system](https://github.com/anbauj/rsps-trend-system) | Relative-strength portfolio with a 12-indicator trend filter across crypto, indices and large caps; every layer tested on its own. **Dashboard updates daily.** | [site](https://anbauj.github.io/rsps-trend-system/) |
+| [Volatility surface](https://github.com/anbauj/vol-surface) | Implied-vol surface for SPX and NIFTY from real option chains: cleaning, parity forwards, implied vols; rebuilds the VIX as a check. *Stage 1 of 4.* | [report](https://github.com/anbauj/vol-surface/blob/main/report/Volatility_Surface_Report.pdf) |
 | [Kalman pairs trading](https://github.com/anbauj/kalman-pairs-trading) | Replaces a fixed hedge ratio with a Kalman filter, fitted by maximum likelihood, in a controlled comparison | [site](https://anbauj.github.io/kalman-pairs-trading/) |
 | [Hawkes market orders](https://github.com/anbauj/hawkes-market-orders) | Self-exciting point process on Binance trades: market orders trigger their own aftershocks | [site](https://anbauj.github.io/hawkes-market-orders/) |
 | [Marchenko–Pastur correlations](https://github.com/anbauj/marchenko-pastur-correlations) | Random-matrix theory separates signal from noise in a stock correlation matrix; walk-forward portfolios | [site](https://anbauj.github.io/marchenko-pastur-correlations/) |
